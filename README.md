@@ -26,6 +26,15 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
+### Niveau par langage
+
+- Java: intermediaire
+- C#: intermediaire
+- JavaScript: debutant/intermediaire
+- TypeScript: debutant
+- PHP: debutant
+- HTML/CSS: intermediaire
+
 ### Outils
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -77,11 +86,9 @@ Tu peux me contacter via GitHub pour discuter d'un projet, echanger des ressourc
 
 ## 📊 Statistiques GitHub
 
-<p align="center">
-	<img src="https://github-readme-stats.vercel.app/api?username=Clementfranch&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-	<br/>
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Clementfranch&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Clementfranch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)](https://github.com/Clementfranch)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Clementfranch&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/Clementfranch)
 
 ---
 
