@@ -9,8 +9,11 @@
 - Etudiant en informatique a HELMo Liege, orientation DevApp
 - Je travaille sur des projets personnels pour progresser en continu
 - J'apprends actuellement Arch Linux et Git en cours
-- Passionne par Linux, l'open-source et l'organisation de la connaissance avec Obsidian
-- Objectif actuel: apprendre a modder Hytale
+- Passionné par l'open-source, la technologie
+- Objectif actuel: 
+  apprendre a modder Hytale
+  apprendre le c 
+  apprendre 
 
 ---
 
@@ -29,7 +32,7 @@
 ### Niveau par langage
 
 - Java: intermediaire
-- C#: intermediaire
+- C#: 
 - JavaScript: debutant/intermediaire
 - TypeScript: debutant
 - PHP: debutant
